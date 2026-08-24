@@ -1,0 +1,10 @@
+{
+  "name": "FauzanCare Pharmacy Management System",
+  "description": "Comprehensive, enterprise-grade Pharmacy Management System with POS, FEFO batch tracking, prescription dispensing, inventory, customer & supplier management, financial reporting, and audit logs.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
